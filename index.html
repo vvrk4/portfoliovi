@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kotla Vishnuvardhan Reddy | Portfolio</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Poppins', sans-serif;
+  background:#0b1026;
+  color:#e8eaff;
+}
+
+/* ================= NAVBAR ================= */
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:rgba(10,15,45,0.9);
+  backdrop-filter: blur(10px);
+  z-index:1000;
+}
+
+nav ul{
+  display:flex;
+  justify-content:center;
+  list-style:none;
+  padding:15px;
+}
+
+nav li{
+  margin:0 18px;
+}
+
+nav a{
+  color:#ffb6ff;
+  text-decoration:none;
+  font-weight:600;
+}
+
+/* ================= HERO ================= */
+.hero{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding-top:80px;
+  background:linear-gradient(135deg,#1e3a8a,#2563eb,#9333ea);
+}
+
+.hero-content{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+/* ================= PROFILE IMAGE ================= */
+.profile-pic{
+  width:180px;
+  height:180px;
+  border-radius:50%;
+  border:5px solid #ffb6ff;
+  object-fit:cover;
+  box-shadow:0 0 30px #ffb6ff;
+  margin-bottom:20px;
+  transition:0.4s;
+}
+
+.profile-pic:hover{
+  transform:scale(1.05);
+  box-shadow:0 0 45px #7df9ff;
+}
+
+.hero h1{
+  font-size:2.6rem;
+  color:#ffffff;
+}
+
+.hero p{
+  font-size:1.2rem;
+  color:#c7d2ff;
+}
+
+/* ================= SECTIONS ================= */
+section{
+  padding:100px 12%;
+}
+
+h2{
+  text-align:center;
+  font-size:2.2rem;
+  margin-bottom:40px;
+  color:#ffb6ff;
+}
+
+/* ================= CARDS ================= */
+.card{
+  background:rgba(255,255,255,0.08);
+  padding:28px;
+  border-radius:18px;
+  box-shadow:0 0 30px rgba(125,249,255,0.15);
+}
+
+.card a{
+  color:#7df9ff;
+  text-decoration:none;
+  font-weight:600;
+}
+
+.card a:hover{
+  text-decoration:underline;
+}
+
+/* ================= GRID ================= */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:30px;
+}
+
+/* ================= SKILLS ================= */
+.skill{
+  display:inline-block;
+  margin:6px;
+  padding:10px 16px;
+  border-radius:22px;
+  background:linear-gradient(135deg,#7df9ff,#ffb6ff);
+  color:#0b1026;
+  font-weight:600;
+}
+
+/* ================= FOOTER ================= */
+footer{
+  background:#05081f;
+  color:#c7d2ff;
+  text-align:center;
+  padding:30px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:768px){
+  section{
+    padding:80px 6%;
+  }
+  .hero h1{
+    font-size:2rem;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+<ul>
+  <li><a href="#home">Home</a></li>
+  <li><a href="#about">About</a></li>
+  <li><a href="#skills">Skills</a></li>
+  <li><a href="#projects">Projects</a></li>
+  <li><a href="#certificates">Certificates</a></li>
+  <li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="hero">
+  <div class="hero-content">
+    <img 
+      src="https://github.com/Saitharun8080/vishnu/blob/main/WhatsApp%20Image%202026-01-31%20at%2012.48.34.jpeg?raw=true"
+      alt="Kotla Vishnuvardhan Reddy"
+      class="profile-pic"
+    >
+    <h1>Kotla Vishnuvardhan Reddy</h1>
+    <p>Aspiring Cloud Engineer</p>
+    <p>Turning effort into skill, step by step</p>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<h2>About Me</h2>
+<div class="card">
+<p>
+I am an aspiring Cloud Engineer with a strong interest in Cloud Computing.
+I enjoy building real-world applications and deploying them using modern
+cloud technologies. Consistency and disciplined learning are the keys to
+long-term growth.
+</p>
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+<h2>Skills</h2>
+<div class="card">
+  <span class="skill">C++</span>
+  <span class="skill">C</span>
+  <span class="skill">JavaScript</span>
+  <span class="skill">AWS Services</span>
+  <span class="skill">Kubernetes</span>
+  <span class="skill">Docker</span>
+  <span class="skill">Git</span>
+  <span class="skill">GitHub</span>
+  <span class="skill">MySQL</span>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+<h2>Projects</h2>
+<div class="grid">
+
+  <div class="card">
+    <h3>Learning Management System (LMS)</h3>
+    <p>
+      This project is a cloud-based Learning Management System designed to manage
+      courses, users, and learning content efficiently. It enables learners to
+      access educational resources anytime using a scalable cloud environment.
+      The application is deployed on AWS EC2 and uses Amazon S3 for secure file
+      storage and content management. Through this project, I gained practical
+      experience in cloud deployment, storage integration, and system architecture.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>Trivia Bot – Quiz Application</h3>
+    <p>
+      Trivia Bot is an interactive quiz application that challenges users with
+      multiple-choice questions in real time. It provides instant feedback and
+      automatic score calculation to improve user engagement. The application
+      focuses on a smooth and simple user interface for better usability.
+      This project helped me strengthen my JavaScript logic, problem-solving,
+      and application flow design skills.
+    </p>
+    <a href="https://github.com/codespaces?repository_id=1146490308" target="_blank">
+      🔗 View Project on GitHub
+    </a>
+  </div>
+
+</div>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certificates">
+<h2>Certificates</h2>
+<div class="grid">
+
+  <div class="card">
+    <strong>AWS Academy Graduate – Cloud Architecting</strong>
+    <p>Training Badge · 60 Hours</p>
+    <p>Issued: January 2026</p>
+    <a href="https://www.credly.com/go/0KnjxX5D" target="_blank">
+      🔗 View Digital Badge
+    </a>
+  </div>
+
+  <div class="card">
+    <strong>Python towards ML/AI</strong>
+    <p>CSE Pathshala · Live Course</p>
+    <p>Dec 2023 – Jan 2024</p>
+    <img 
+      src="images/python-ml-ai-certificate.png"
+      alt="Python ML AI Certificate"
+      style="width:100%; margin-top:15px; border-radius:12px;"
+    >
+  </div>
+
+  <div class="card">
+    <strong>Responsive Web Design – freeCodeCamp</strong>
+    <p>freeCodeCamp.org Certification</p>
+    <a href="https://freecodecamp.org/certification/fccfe7f0bce-b3a2-4c82-bbf8-17c4e160e67a/responsive-web-design" target="_blank">
+      🔗 View Certificate
+    </a>
+  </div>
+
+  <div class="card">
+    The Bits and Bytes of Computer Networking – Sep 2024
+  </div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact</h2>
+<div class="card">
+  <p>📧 Email:
+    <a href="mailto:Vishnuvardhanreddykotla946@gmail.com">
+      Vishnuvardhanreddykotla946@gmail.com
+    </a>
+  </p>
+  <p>🔗 LinkedIn:
+    <a href="https://www.linkedin.com/in/vishnu-vardhan4" target="_blank">
+      linkedin.com/in/vishnu-vardhan4
+    </a>
+  </p>
+  <p>💻 GitHub:
+    <a href="https://github.com/vishnu" target="_blank">
+      github.com/vishnu
+    </a>
+  </p>
+  <p>📞 Phone:
+    <a href="tel:+919347420438">+91 93474 20438</a>
+  </p>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>© 2026 Kotla Vishnuvardhan Reddy</p>
+<p>Personal Portfolio</p>
+</footer>
+
+</body>
+</html>
